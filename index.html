@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1a1410" />
+  <meta name="description" content="Crowned is the best barbershop in Chennai — vintage-inspired master barbers offering signature cuts, traditional cut-throat shaves and the finest grooming. Walk-ins welcome. Est. MMXXV." />
+  <meta property="og:title" content="Crowned · Master Barbers" />
+  <meta property="og:description" content="Where every gentleman leaves crowned. A vintage-inspired barbershop in Chennai. Walk-ins welcome." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/og-card.jpg" />
+  <title>Crowned · Chennai's Finest Barbershop · Master Barbers</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Italianno&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Crowned",
+    "slogan": "The best barbershop in Chennai.",
+    "description": "Vintage-inspired master barbers in Chennai. Signature cuts, cut-throat shaves, beard sculpting.",
+    "areaServed": { "@type": "City", "name": "Chennai" },
+    "image": "assets/images/og-card.jpg",
+    "priceRange": "₹₹",
+    "telephone": "+91 00000 00000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "[Street Address]",
+      "addressLocality": "Chennai",
+      "postalCode": "[Postcode]",
+      "addressCountry": "IN"
+    },
+    "openingHours": ["Tu-Fr HH:MM-HH:MM", "Sa HH:MM-HH:MM", "Su HH:MM-HH:MM"]
+  }
+  </script>
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ░░░ PAGE LOADER ░░░ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-crown">
+      <svg viewBox="0 0 80 60" aria-hidden="true">
+        <use href="#crown-mark" />
+      </svg>
+    </div>
+    <div class="loader-text">CROWNED</div>
+  </div>
+
+  <!-- ░░░ SVG SPRITE ░░░ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="crown-mark" viewBox="0 0 80 60">
+        <!-- Stylised crown: 5 points, jewel centre -->
+        <path d="M5 50 L5 22 L18 38 L28 12 L40 32 L52 12 L62 38 L75 22 L75 50 Z" fill="currentColor" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" />
+        <rect x="5" y="48" width="70" height="6" fill="currentColor" />
+        <circle cx="40" cy="22" r="3" fill="#5a1a1a" stroke="currentColor" stroke-width="1.2" />
+        <circle cx="18" cy="32" r="1.6" fill="#5a1a1a" />
+        <circle cx="62" cy="32" r="1.6" fill="#5a1a1a" />
+        <rect x="3" y="56" width="74" height="2.4" fill="currentColor" />
+      </symbol>
+
+      <symbol id="ornament" viewBox="0 0 100 20">
+        <path d="M0 10 H38 M62 10 H100" stroke="currentColor" stroke-width="0.8" fill="none" />
+        <circle cx="44" cy="10" r="1.4" fill="currentColor" />
+        <circle cx="56" cy="10" r="1.4" fill="currentColor" />
+        <path d="M50 4 L52 10 L50 16 L48 10 Z" fill="currentColor" />
+      </symbol>
+
+      <symbol id="scissors" viewBox="0 0 24 24">
+        <circle cx="6" cy="6" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M9 8 L21 18 M9 16 L21 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </symbol>
+
+      <symbol id="razor" viewBox="0 0 24 24">
+        <path d="M3 18 L14 7 L18 11 L7 22 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M15 6 L21 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </symbol>
+
+      <symbol id="beard" viewBox="0 0 24 24">
+        <path d="M6 6 Q12 4 18 6 L18 12 Q18 19 12 22 Q6 19 6 12 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        <path d="M9 10 Q12 12 15 10" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ░░░ TOP MARQUEE ░░░ -->
+  <div class="marquee-bar" role="presentation">
+    <div class="marquee-track">
+      <span>EST. MMXXV</span><span class="dot">✦</span>
+      <span>Walk-ins Welcome</span><span class="dot">✦</span>
+      <span>Master Barbers</span><span class="dot">✦</span>
+      <span>Chennai</span><span class="dot">✦</span>
+      <span>Cut · Shave · Sculpt</span><span class="dot">✦</span>
+      <span>The Crown Standard</span><span class="dot">✦</span>
+      <span>EST. MMXXV</span><span class="dot">✦</span>
+      <span>Walk-ins Welcome</span><span class="dot">✦</span>
+      <span>Master Barbers</span><span class="dot">✦</span>
+      <span>Chennai</span><span class="dot">✦</span>
+      <span>Cut · Shave · Sculpt</span><span class="dot">✦</span>
+      <span>The Crown Standard</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ░░░ HEADER / NAV ░░░ -->
+  <header class="site-header" id="header">
+    <nav class="nav-wrap" aria-label="Primary">
+      <ul class="nav-list nav-left">
+        <li><a href="#about">The Story</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#ritual">Why Crowned</a></li>
+      </ul>
+
+      <a href="#hero" class="brand" aria-label="Crowned — home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 80 60"><use href="#crown-mark"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">CROWNED</span>
+          <span class="brand-sub">· Master Barbers ·</span>
+        </span>
+      </a>
+
+      <ul class="nav-list nav-right">
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#book" class="nav-cta">Book a Chair</a></li>
+      </ul>
+
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" id="menuToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ░░░ MOBILE MENU ░░░ -->
+  <aside class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <a href="#about">The Story</a>
+      <a href="#services">Services</a>
+      <a href="#ritual">Why Crowned</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit</a>
+      <a href="#book" class="nav-cta">Book a Chair</a>
+      <div class="mobile-foot">
+        <svg viewBox="0 0 80 60"><use href="#crown-mark"/></svg>
+        <span>EST. MMXXV</span>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <!-- HERO                                                          -->
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <section id="hero" class="hero">
+      <div class="hero-grain"></div>
+      <div class="hero-vignette"></div>
+
+      <!-- Royal warrant top right -->
+      <div class="warrant" aria-hidden="true">
+        <div class="warrant-inner">
+          <svg viewBox="0 0 80 60"><use href="#crown-mark"/></svg>
+          <span class="warrant-top">Est.</span>
+          <span class="warrant-bot">MMXXV</span>
+        </div>
+      </div>
+
+      <!-- Barber pole bottom left -->
+      <div class="barber-pole" aria-hidden="true">
+        <div class="barber-pole-cap"></div>
+        <div class="barber-pole-tube"><div class="barber-pole-stripes"></div></div>
+        <div class="barber-pole-cap"></div>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-eyebrow">
+          <span class="line"></span>
+          <span>Chennai's Finest Barbers</span>
+          <span class="line"></span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="letter">C</span><span class="letter">R</span><span class="letter">O</span><span class="letter">W</span><span class="letter">N</span><span class="letter">E</span><span class="letter">D</span>
+        </h1>
+
+        <p class="hero-tagline">
+          <span class="word" style="--word-i:0">Master</span>
+          <span class="word" style="--word-i:1">Barbers</span>
+          <span class="word" style="--word-i:2">·</span>
+          <span class="word" style="--word-i:3">Est.</span>
+          <span class="word" style="--word-i:4">MMXXV</span>
+          <span class="word" style="--word-i:5">·</span>
+          <span class="word" style="--word-i:6">Chennai</span>
+        </p>
+
+        <div class="ornament-divider">
+          <svg viewBox="0 0 100 20"><use href="#ornament"/></svg>
+        </div>
+
+        <p class="hero-pitch">
+          Where every gentleman<br/>
+          <em>leaves crowned.</em>
+        </p>
+
+        <div class="hero-cta">
+          <a href="#book" class="btn btn-primary">Book Your Chair</a>
+          <a href="#services" class="btn btn-ghost">View Services</a>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to story">
+        <span>Continue</span>
+        <span class="arrow">↓</span>
+      </a>
+    </section>
+
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <!-- ACCLAIM — Chennai's finest                                    -->
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <section class="acclaim" aria-label="Why Crowned is Chennai's finest">
+      <div class="container">
+        <p class="acclaim-lead fade-up">Chennai's finest chair — <em>earned, not claimed.</em></p>
+        <div class="acclaim-stats">
+          <div class="acclaim-stat fade-up">
+            <span class="acclaim-num">[4.9]★</span>
+            <span class="acclaim-label">[Average rating]</span>
+          </div>
+          <div class="acclaim-stat fade-up">
+            <span class="acclaim-num">[12,000]+</span>
+            <span class="acclaim-label">[Gentlemen served]</span>
+          </div>
+          <div class="acclaim-stat fade-up">
+            <span class="acclaim-num">№ 1</span>
+            <span class="acclaim-label">Barbershop in Chennai</span>
+          </div>
+          <div class="acclaim-stat fade-up">
+            <span class="acclaim-num">MMXXV</span>
+            <span class="acclaim-label">Established</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <!-- ABOUT                                                         -->
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-label fade-up">No. I · The Story</div>
+        <h2 class="section-title fade-up">The Crown Standard</h2>
+        <div class="ornament-divider fade-up">
+          <svg viewBox="0 0 100 20"><use href="#ornament"/></svg>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-frame fade-up">
+            <div class="frame ornate" data-replace="about-portrait">
+              <div class="frame-inner">
+                <span class="frame-corner tl"></span>
+                <span class="frame-corner tr"></span>
+                <span class="frame-corner bl"></span>
+                <span class="frame-corner br"></span>
+                <span class="frame-placeholder">Photograph<br/><small>Replace with assets/images/about.jpg</small></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy fade-up">
+            <p class="lead">[Lead sentence — e.g. why Crowned is Chennai's most-loved chair, with one or two <em>italic flourish</em> words.]</p>
+            <p>[Paragraph one — the philosophy of the shop, the atmosphere a guest walks into, the ritual.]</p>
+            <p>[Paragraph two — the craft, the tools, the people, what sets you apart from every other barbershop.]</p>
+            <p>[Paragraph three — the closing thought; what the guest takes away with them when they leave.]</p>
+            <p class="signature">— The House of Crowned</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <!-- SERVICES                                                      -->
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-label fade-up">No. II · The Services</div>
+        <h2 class="section-title fade-up">The Card</h2>
+        <div class="ornament-divider fade-up">
+          <svg viewBox="0 0 100 20"><use href="#ornament"/></svg>
+        </div>
+
+        <div class="services-list">
+          <article class="service fade-up">
+            <div class="service-num">I</div>
+            <div class="service-body">
+              <h3>[Bundle Name I]</h3>
+              <p>[Short description — what's included and how it makes the guest feel.]</p>
+              <span class="service-time">— min</span>
+            </div>
+            <div class="service-leaders"></div>
+            <div class="service-price">₹—</div>
+          </article>
+
+          <article class="service fade-up">
+            <div class="service-num">II</div>
+            <div class="service-body">
+              <h3>[Bundle Name II]</h3>
+              <p>[Short description — what's included and how it makes the guest feel.]</p>
+              <span class="service-time">— min</span>
+            </div>
+            <div class="service-leaders"></div>
+            <div class="service-price">₹—</div>
+          </article>
+
+          <article class="service fade-up">
+            <div class="service-num">III</div>
+            <div class="service-body">
+              <h3>[Bundle Name III]</h3>
+              <p>[Short description — what's included and how it makes the guest feel.]</p>
+              <span class="service-time">— min</span>
+            </div>
+            <div class="service-leaders"></div>
+            <div class="service-price">₹—</div>
+          </article>
+
+          <article class="service fade-up">
+            <div class="service-num">IV</div>
+            <div class="service-body">
+              <h3>[Bundle Name IV]</h3>
+              <p>[Short description — what's included and how it makes the guest feel.]</p>
+              <span class="service-time">— min</span>
+            </div>
+            <div class="service-leaders"></div>
+            <div class="service-price">₹—</div>
+          </article>
+
+          <article class="service fade-up">
+            <div class="service-num">V</div>
+            <div class="service-body">
+              <h3>[Bundle Name V]</h3>
+              <p>[Short description — what's included and how it makes the guest feel.]</p>
+              <span class="service-time">— min</span>
+            </div>
+            <div class="service-leaders"></div>
+            <div class="service-price">₹—</div>
+          </article>
+
+          <article class="service fade-up featured">
+            <div class="service-num">VI</div>
+            <div class="service-body">
+              <h3>[Bundle Name VI] <span class="badge">[Tag]</span></h3>
+              <p>[Short description — what's included and how it makes the guest feel.]</p>
+              <span class="service-time">— min</span>
+            </div>
+            <div class="service-leaders"></div>
+            <div class="service-price">₹—</div>
+          </article>
+        </div>
+
+        <p class="services-note fade-up">[Optional note — what's complimentary with every booking.] <em>[Italic tagline.]</em></p>
+      </div>
+    </section>
+
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <!-- THE RITUAL                                                    -->
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <section id="ritual" class="section ritual">
+      <div class="container">
+        <div class="section-label fade-up">No. III · The Difference</div>
+        <h2 class="section-title fade-up">Why We're Chennai's Finest</h2>
+        <div class="ornament-divider fade-up">
+          <svg viewBox="0 0 100 20"><use href="#ornament"/></svg>
+        </div>
+
+        <p class="ritual-intro fade-up">[Lead sentence — in one line, why no barbershop in Chennai compares.]</p>
+
+        <ol class="ritual-track">
+          <li class="ritual-step fade-up">
+            <div class="ritual-numeral"><span>I</span></div>
+            <div class="ritual-ornament" aria-hidden="true"><svg viewBox="0 0 100 20"><use href="#ornament"/></svg></div>
+            <h3>The Craft</h3>
+            <p>[Why your barbers' hands are the most skilled in the city.]</p>
+          </li>
+          <li class="ritual-step fade-up">
+            <div class="ritual-numeral"><span>II</span></div>
+            <div class="ritual-ornament" aria-hidden="true"><svg viewBox="0 0 100 20"><use href="#ornament"/></svg></div>
+            <h3>The Blade</h3>
+            <p>[Why your tools and technique outclass every chair in Chennai.]</p>
+          </li>
+          <li class="ritual-step fade-up">
+            <div class="ritual-numeral"><span>III</span></div>
+            <div class="ritual-ornament" aria-hidden="true"><svg viewBox="0 0 100 20"><use href="#ornament"/></svg></div>
+            <h3>The Time</h3>
+            <p>[Why no guest here is ever rushed — the cut takes what it takes.]</p>
+          </li>
+          <li class="ritual-step fade-up">
+            <div class="ritual-numeral"><span>IV</span></div>
+            <div class="ritual-ornament" aria-hidden="true"><svg viewBox="0 0 100 20"><use href="#ornament"/></svg></div>
+            <h3>The Standard</h3>
+            <p>[Why a fresh blade and a spotless station come as standard, every time.]</p>
+          </li>
+          <li class="ritual-step fade-up">
+            <div class="ritual-numeral"><span>V</span></div>
+            <div class="ritual-ornament" aria-hidden="true"><svg viewBox="0 0 100 20"><use href="#ornament"/></svg></div>
+            <h3>The Room</h3>
+            <p>[Why the room feels unlike any other barbershop in Chennai.]</p>
+          </li>
+          <li class="ritual-step fade-up">
+            <div class="ritual-numeral"><span>VI</span></div>
+            <div class="ritual-ornament" aria-hidden="true"><svg viewBox="0 0 100 20"><use href="#ornament"/></svg></div>
+            <h3>The Promise</h3>
+            <p>[Why every guest leaves crowned — and what you stake on it.]</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <!-- GALLERY                                                       -->
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <div class="section-label fade-up">No. IV · The Gallery</div>
+        <h2 class="section-title fade-up">From The Chair</h2>
+        <div class="ornament-divider fade-up">
+          <svg viewBox="0 0 100 20"><use href="#ornament"/></svg>
+        </div>
+
+        <div class="masonry">
+          <figure class="masonry-item tall fade-up" data-replace="gallery-1">
+            <div class="frame-placeholder">assets/images/gallery-1.jpg</div>
+            <figcaption>The Crown Cut</figcaption>
+          </figure>
+          <figure class="masonry-item fade-up" data-replace="gallery-2">
+            <div class="frame-placeholder">assets/images/gallery-2.jpg</div>
+            <figcaption>Hot Towel</figcaption>
+          </figure>
+          <figure class="masonry-item wide fade-up" data-replace="gallery-3">
+            <div class="frame-placeholder">assets/images/gallery-3.jpg</div>
+            <figcaption>The Shop Floor</figcaption>
+          </figure>
+          <figure class="masonry-item fade-up" data-replace="gallery-4">
+            <div class="frame-placeholder">assets/images/gallery-4.jpg</div>
+            <figcaption>Strop &amp; Steel</figcaption>
+          </figure>
+          <figure class="masonry-item tall fade-up" data-replace="gallery-5">
+            <div class="frame-placeholder">assets/images/gallery-5.jpg</div>
+            <figcaption>Beard Sculpt</figcaption>
+          </figure>
+          <figure class="masonry-item fade-up" data-replace="gallery-6">
+            <div class="frame-placeholder">assets/images/gallery-6.jpg</div>
+            <figcaption>The Coronation</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <!-- TESTIMONIALS                                                  -->
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-label fade-up">No. V · The Word</div>
+        <h2 class="section-title fade-up">From Our Gentlemen</h2>
+        <div class="ornament-divider fade-up">
+          <svg viewBox="0 0 100 20"><use href="#ornament"/></svg>
+        </div>
+
+        <div class="testimonial-stage fade-up" id="testimonialStage">
+          <blockquote class="testimonial active">
+            <p>“[Customer testimonial — a quote about their experience.]”</p>
+            <footer>— [Customer Name]</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>“[Customer testimonial — a quote about their experience.]”</p>
+            <footer>— [Customer Name]</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>“[Customer testimonial — a quote about their experience.]”</p>
+            <footer>— [Customer Name]</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>“[Customer testimonial — a quote about their experience.]”</p>
+            <footer>— [Customer Name]</footer>
+          </blockquote>
+        </div>
+
+        <div class="testimonial-dots" id="testimonialDots" role="tablist" aria-label="Testimonials">
+          <button class="dot active" data-i="0" aria-label="Testimonial 1"></button>
+          <button class="dot" data-i="1" aria-label="Testimonial 2"></button>
+          <button class="dot" data-i="2" aria-label="Testimonial 3"></button>
+          <button class="dot" data-i="3" aria-label="Testimonial 4"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <!-- BOOK & VISIT                                                  -->
+    <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+    <section id="book" class="section book">
+      <div class="container">
+        <div class="section-label fade-up">No. VI · The Booking</div>
+        <h2 class="section-title fade-up">Reserve Your Chair</h2>
+        <div class="ornament-divider fade-up">
+          <svg viewBox="0 0 100 20"><use href="#ornament"/></svg>
+        </div>
+
+        <p class="walkin-note fade-up">Walk in anytime — or reserve a chair below.</p>
+
+        <div class="book-grid">
+          <form class="booking-form fade-up" id="bookingForm" novalidate>
+            <div class="form-row">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" required autocomplete="name" placeholder="Sir / Madam" />
+              </label>
+              <label>
+                <span>Telephone</span>
+                <input type="tel" name="phone" required autocomplete="tel" placeholder="07000 000 000" />
+              </label>
+            </div>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required autocomplete="email" placeholder="your@email.com" />
+            </label>
+
+            <div class="form-row">
+              <label>
+                <span>Date</span>
+                <input type="date" name="date" required />
+              </label>
+              <label>
+                <span>Preferred Time</span>
+                <input type="time" name="time" required />
+              </label>
+            </div>
+
+            <label>
+              <span>Notes (optional)</span>
+              <textarea name="notes" rows="3" placeholder="First visit? Allergies? Anything we should know?"></textarea>
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-block">Request a Booking</button>
+            <p class="form-fineprint">Walk-ins always welcome. Bookings confirmed by telephone within the hour.</p>
+          </form>
+
+          <aside class="visit-info fade-up" id="visit">
+            <div class="visit-card">
+              <div class="visit-section">
+                <h4>Address</h4>
+                <p>
+                  [Street Address]<br/>
+                  Chennai [Postcode]<br/>
+                  India
+                </p>
+              </div>
+
+              <div class="visit-section">
+                <h4>Hours</h4>
+                <ul class="hours">
+                  <li><span>Monday</span><span>00 — 00</span></li>
+                  <li><span>Tuesday</span><span>00 — 00</span></li>
+                  <li><span>Wednesday</span><span>00 — 00</span></li>
+                  <li><span>Thursday</span><span>00 — 00</span></li>
+                  <li><span>Friday</span><span>00 — 00</span></li>
+                  <li><span>Saturday</span><span>00 — 00</span></li>
+                  <li><span>Sunday</span><span>00 — 00</span></li>
+                </ul>
+              </div>
+
+              <div class="visit-section">
+                <h4>Contact</h4>
+                <p>
+                  <a href="tel:+910000000000">+91 00000 00000</a><br/>
+                  <a href="mailto:hello@crowned.in">hello@crowned.in</a>
+                </p>
+              </div>
+
+              <div class="visit-seal" aria-hidden="true">
+                <svg viewBox="0 0 80 60"><use href="#crown-mark"/></svg>
+                <span>House of<br/>Crowned</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <!-- FOOTER                                                        -->
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand brand-footer">
+            <span class="brand-icon"><svg viewBox="0 0 80 60"><use href="#crown-mark"/></svg></span>
+            <span class="brand-text">
+              <span class="brand-name">CROWNED</span>
+              <span class="brand-sub">· Master Barbers ·</span>
+            </span>
+          </div>
+          <p>Chennai's finest chair. Where every gentleman leaves crowned.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Visit</h5>
+          <p>[Street Address]<br/>Chennai [Postcode]<br/>+91 00000 00000</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>The House</h5>
+          <ul>
+            <li><a href="#about">The Story</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#ritual">Why Crowned</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Follow</h5>
+          <ul class="social">
+            <li><a href="#" aria-label="Instagram">Instagram</a></li>
+            <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© MMXXV Crowned · Master Barbers</span>
+        <span class="footer-meta">Crafted in Chennai with care.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ░░░ CONFIRMATION MODAL ░░░ -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <div class="modal-seal">
+        <svg viewBox="0 0 80 60"><use href="#crown-mark"/></svg>
+      </div>
+      <h3 id="modalTitle">Your Chair is Reserved</h3>
+      <div class="ornament-divider">
+        <svg viewBox="0 0 100 20"><use href="#ornament"/></svg>
+      </div>
+      <p>Confirmation №&nbsp;<strong id="confirmNumber">CRWN-000000</strong></p>
+      <p class="modal-body">We have your request. To confirm instantly, send it to us on WhatsApp — otherwise we'll be in touch shortly.</p>
+      <div class="modal-actions">
+        <a class="btn btn-primary" id="waConfirm" href="#" target="_blank" rel="noopener">
+          <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13c-1.52 0-3.01-.41-4.3-1.18l-.31-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.35c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+          Confirm on WhatsApp
+        </a>
+        <button class="btn btn-ghost" data-close>Very Good</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
