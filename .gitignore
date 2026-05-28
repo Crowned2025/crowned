@@ -4,9 +4,10 @@ ehthumbs.db
 desktop.ini
 .DS_Store
 
-# Editors
+# Editors / tooling
 .vscode/
 .idea/
+.claude/
 *.swp
 
 # Build / local artifacts
